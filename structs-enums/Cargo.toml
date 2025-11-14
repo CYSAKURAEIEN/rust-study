@@ -1,0 +1,7 @@
+[package]
+name = "structs-enums"
+edition.workspace = true
+version.workspace = true
+authors.workspace = true
+
+[dependencies]
