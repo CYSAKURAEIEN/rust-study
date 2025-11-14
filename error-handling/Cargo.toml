@@ -1,0 +1,7 @@
+[package]
+name = "error-handling"
+edition.workspace = true
+version.workspace = true
+authors.workspace = true
+
+[dependencies]

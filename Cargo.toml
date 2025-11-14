@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "basics",
+    "ownership",
+    "structs-enums",
+    "error-handling",
+    "collections",
+    "generics-traits",
+    "lifetimes",
+    "smart-pointers",
+    "concurrency",
+]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+authors = ["Rust Study Project"]
